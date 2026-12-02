@@ -1,0 +1,26 @@
+[
+    {
+        "project": "RF",
+        "name": "RF M2 Deployment",
+        "url": "https://example.com",
+        "http_status": 200,
+        "result": "VALID",
+        "details": "URL accessible"
+    },
+    {
+        "project": "CX",
+        "name": "CX Gateway Runbook",
+        "url": "https://www.python.org",
+        "http_status": 200,
+        "result": "VALID",
+        "details": "URL accessible"
+    },
+    {
+        "project": "LMC",
+        "name": "LMC MediaLive Runbook",
+        "url": "invalid-url",
+        "http_status": null,
+        "result": "FAILED",
+        "details": "Invalid URL format"
+    }
+]
